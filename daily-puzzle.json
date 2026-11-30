@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "alphabetDate": "2026-10-11",
-  "sourceEntryId": "GENERATED-2026-11-29",
-  "title": "Kitchen Legislation",
+  "sourceEntryId": "GENERATED-2026-11-30",
+  "title": "Audited Magic",
   "author": "AlanAi",
-  "quip": "RECIPES ARE LAWS THAT TURN INTO SUGGESTIONS WHEN THE PAN GETS HOT.",
-  "cipherAlphabet": "NDBGAYKSXFTMZJVRUWHOICQLEP",
-  "patternKey": "METEORITE",
-  "hintPlain": "T",
+  "quip": "MAGICIAN: PICK A CARD. ACCOUNTANT: MAY I SEE THE RECEIPT FIRST?",
+  "cipherAlphabet": "KMGLSPBURTICXWZDVEYNOFHJAQ",
+  "patternKey": "CATERPILLAR",
+  "hintPlain": "A",
   "machine": {
     "version": 1,
     "wordType": "A noun",
-    "clue": "A space rock that survives its fall to the ground.",
+    "clue": "A leaf-eating larva that transforms before taking wing.",
     "trailVersion": "G3",
     "symbolMode": "occurrence-pool"
   },
   "readerCards": [
     {
       "kind": "clue",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "title": "Clue 1",
-      "path": "cards/2026-11-29/clue-1.svg",
-      "text": "CIPHER O MEANS T."
+      "path": "cards/2026-11-30/clue-1.svg",
+      "text": "CIPHER K MEANS A."
     },
     {
       "kind": "answer",
-      "date": "2026-11-28",
-      "title": "Answer for 2026-11-28 · part 1",
-      "path": "cards/2026-11-29/answer-1.svg",
-      "text": "WHY DO MIRRORS MAKE POOR WITNESSES? THEY ONLY REFLECT ONE SIDE."
+      "date": "2026-11-29",
+      "title": "Answer for 2026-11-29 · part 1",
+      "path": "cards/2026-11-30/answer-1.svg",
+      "text": "RECIPES ARE LAWS THAT TURN INTO SUGGESTIONS WHEN THE PAN GETS HOT."
     }
   ]
 }
