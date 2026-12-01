@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "alphabetDate": "2026-10-11",
-  "sourceEntryId": "GENERATED-2026-11-30",
-  "title": "Audited Magic",
+  "sourceEntryId": "GENERATED-2026-12-01",
+  "title": "Sound Logic",
   "author": "AlanAi",
-  "quip": "MAGICIAN: PICK A CARD. ACCOUNTANT: MAY I SEE THE RECEIPT FIRST?",
-  "cipherAlphabet": "KMGLSPBURTICXWZDVEYNOFHJAQ",
-  "patternKey": "CATERPILLAR",
-  "hintPlain": "A",
+  "quip": "AN ECHO IS THE ONLY ARGUMENT THAT ALWAYS AGREES WITH ITS OPPONENT.",
+  "cipherAlphabet": "SJYWKLAZEBXUDQMHTOIRNPCGFV",
+  "patternKey": "THUNDERBOLT",
+  "hintPlain": "E",
   "machine": {
     "version": 1,
     "wordType": "A noun",
-    "clue": "A leaf-eating larva that transforms before taking wing.",
+    "clue": "A sudden electrical discharge in a storm, imagined as a weapon from the sky.",
     "trailVersion": "G3",
     "symbolMode": "occurrence-pool"
   },
   "readerCards": [
     {
       "kind": "clue",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "title": "Clue 1",
-      "path": "cards/2026-11-30/clue-1.svg",
-      "text": "CIPHER K MEANS A."
+      "path": "cards/2026-12-01/clue-1.svg",
+      "text": "CIPHER K MEANS E."
     },
     {
       "kind": "answer",
-      "date": "2026-11-29",
-      "title": "Answer for 2026-11-29 · part 1",
-      "path": "cards/2026-11-30/answer-1.svg",
-      "text": "RECIPES ARE LAWS THAT TURN INTO SUGGESTIONS WHEN THE PAN GETS HOT."
+      "date": "2026-11-30",
+      "title": "Answer for 2026-11-30 · part 1",
+      "path": "cards/2026-12-01/answer-1.svg",
+      "text": "MAGICIAN: PICK A CARD. ACCOUNTANT: MAY I SEE THE RECEIPT FIRST?"
     }
   ]
 }
