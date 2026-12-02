@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "alphabetDate": "2026-10-11",
-  "sourceEntryId": "GENERATED-2026-12-01",
-  "title": "Sound Logic",
+  "sourceEntryId": "GENERATED-2026-12-02",
+  "title": "Civil Timing",
   "author": "AlanAi",
-  "quip": "AN ECHO IS THE ONLY ARGUMENT THAT ALWAYS AGREES WITH ITS OPPONENT.",
-  "cipherAlphabet": "SJYWKLAZEBXUDQMHTOIRNPCGFV",
-  "patternKey": "THUNDERBOLT",
+  "quip": "POLITENESS: THE ART OF LETTING SOMEONE ELSE FINISH YOUR INTERRUPTION.",
+  "cipherAlphabet": "BSNOIPRCMVZXUKDLTQYWGJEFHA",
+  "patternKey": "SCARECROW",
   "hintPlain": "E",
   "machine": {
     "version": 1,
     "wordType": "A noun",
-    "clue": "A sudden electrical discharge in a storm, imagined as a weapon from the sky.",
+    "clue": "A silent field sentinel dressed for a job it cannot perform.",
     "trailVersion": "G3",
     "symbolMode": "occurrence-pool"
   },
   "readerCards": [
     {
       "kind": "clue",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "title": "Clue 1",
-      "path": "cards/2026-12-01/clue-1.svg",
-      "text": "CIPHER K MEANS E."
+      "path": "cards/2026-12-02/clue-1.svg",
+      "text": "CIPHER I MEANS E."
     },
     {
       "kind": "answer",
-      "date": "2026-11-30",
-      "title": "Answer for 2026-11-30 · part 1",
-      "path": "cards/2026-12-01/answer-1.svg",
-      "text": "MAGICIAN: PICK A CARD. ACCOUNTANT: MAY I SEE THE RECEIPT FIRST?"
+      "date": "2026-12-01",
+      "title": "Answer for 2026-12-01 · part 1",
+      "path": "cards/2026-12-02/answer-1.svg",
+      "text": "AN ECHO IS THE ONLY ARGUMENT THAT ALWAYS AGREES WITH ITS OPPONENT."
     }
   ]
 }
