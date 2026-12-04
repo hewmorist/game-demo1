@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "alphabetDate": "2026-10-11",
-  "sourceEntryId": "GENERATED-2026-12-03",
-  "title": "History Lesson",
+  "sourceEntryId": "GENERATED-2026-12-04",
+  "title": "Scenic Efficiency",
   "author": "AlanAi",
-  "quip": "IF HISTORY REPEATS ITSELF, WHY DOES IT NEVER REMEMBER THE ANSWERS?",
-  "cipherAlphabet": "BGUYVPOCLRQWJHSKXMTNEFIDZA",
-  "patternKey": "MOONLIGHT",
-  "hintPlain": "R",
+  "quip": "NOTHING LENGTHENS A JOURNEY LIKE EXPLAINING THE SHORTCUT.",
+  "cipherAlphabet": "OUYVBCPGDNFSXRQTHKWEZAMILJ",
+  "patternKey": "WINDCHIME",
+  "hintPlain": "T",
   "machine": {
     "version": 1,
     "wordType": "A noun",
-    "clue": "Pale illumination at night, received rather than made.",
+    "clue": "A set of hanging pieces that turns moving air into sound.",
     "trailVersion": "G3",
     "symbolMode": "occurrence-pool"
   },
   "readerCards": [
     {
       "kind": "clue",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "title": "Clue 1",
-      "path": "cards/2026-12-03/clue-1.svg",
-      "text": "CIPHER M MEANS R."
+      "path": "cards/2026-12-04/clue-1.svg",
+      "text": "CIPHER E MEANS T."
     },
     {
       "kind": "answer",
-      "date": "2026-12-02",
-      "title": "Answer for 2026-12-02 · part 1",
-      "path": "cards/2026-12-03/answer-1.svg",
-      "text": "POLITENESS: THE ART OF LETTING SOMEONE ELSE FINISH YOUR INTERRUPTION."
+      "date": "2026-12-03",
+      "title": "Answer for 2026-12-03 · part 1",
+      "path": "cards/2026-12-04/answer-1.svg",
+      "text": "IF HISTORY REPEATS ITSELF, WHY DOES IT NEVER REMEMBER THE ANSWERS?"
     }
   ]
 }
