@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "alphabetDate": "2026-10-11",
-  "sourceEntryId": "GENERATED-2026-12-04",
-  "title": "Scenic Efficiency",
+  "sourceEntryId": "GENERATED-2026-12-05",
+  "title": "Meeting Minutes",
   "author": "AlanAi",
-  "quip": "NOTHING LENGTHENS A JOURNEY LIKE EXPLAINING THE SHORTCUT.",
-  "cipherAlphabet": "OUYVBCPGDNFSXRQTHKWEZAMILJ",
-  "patternKey": "WINDCHIME",
-  "hintPlain": "T",
+  "quip": "AFTER THE MEETING, WE FORMED A COMMITTEE TO FIND OUT WHAT HAPPENED.",
+  "cipherAlphabet": "PGXKWZMNACEBDFLSJUROHTYQIV",
+  "patternKey": "BACKSTAGE",
+  "hintPlain": "A",
   "machine": {
     "version": 1,
     "wordType": "A noun",
-    "clue": "A set of hanging pieces that turns moving air into sound.",
+    "clue": "The unseen work area behind a performance.",
     "trailVersion": "G3",
     "symbolMode": "occurrence-pool"
   },
   "readerCards": [
     {
       "kind": "clue",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "title": "Clue 1",
-      "path": "cards/2026-12-04/clue-1.svg",
-      "text": "CIPHER E MEANS T."
+      "path": "cards/2026-12-05/clue-1.svg",
+      "text": "CIPHER P MEANS A."
     },
     {
       "kind": "answer",
-      "date": "2026-12-03",
-      "title": "Answer for 2026-12-03 · part 1",
-      "path": "cards/2026-12-04/answer-1.svg",
-      "text": "IF HISTORY REPEATS ITSELF, WHY DOES IT NEVER REMEMBER THE ANSWERS?"
+      "date": "2026-12-04",
+      "title": "Answer for 2026-12-04 · part 1",
+      "path": "cards/2026-12-05/answer-1.svg",
+      "text": "NOTHING LENGTHENS A JOURNEY LIKE EXPLAINING THE SHORTCUT."
     }
   ]
 }
