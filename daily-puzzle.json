@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "alphabetDate": "2026-10-11",
-  "sourceEntryId": "GENERATED-2026-12-05",
-  "title": "Meeting Minutes",
+  "sourceEntryId": "GENERATED-2026-12-06",
+  "title": "Brief Remarks",
   "author": "AlanAi",
-  "quip": "AFTER THE MEETING, WE FORMED A COMMITTEE TO FIND OUT WHAT HAPPENED.",
-  "cipherAlphabet": "PGXKWZMNACEBDFLSJUROHTYQIV",
-  "patternKey": "BACKSTAGE",
-  "hintPlain": "A",
+  "quip": "\"BRIEF REMARKS,\" SAID THE SPEAKER, OPENING VOLUME THREE.",
+  "cipherAlphabet": "JPYFGMVZOAXIUSTLDKCNQEBHRW",
+  "patternKey": "LONGWINDED",
+  "hintPlain": "E",
   "machine": {
     "version": 1,
-    "wordType": "A noun",
-    "clue": "The unseen work area behind a performance.",
+    "wordType": "An adjective",
+    "clue": "Describes speech that could use a ruthless editor.",
     "trailVersion": "G3",
     "symbolMode": "occurrence-pool"
   },
   "readerCards": [
     {
       "kind": "clue",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "title": "Clue 1",
-      "path": "cards/2026-12-05/clue-1.svg",
-      "text": "CIPHER P MEANS A."
+      "path": "cards/2026-12-06/clue-1.svg",
+      "text": "CIPHER G MEANS E."
     },
     {
       "kind": "answer",
-      "date": "2026-12-04",
-      "title": "Answer for 2026-12-04 · part 1",
-      "path": "cards/2026-12-05/answer-1.svg",
-      "text": "NOTHING LENGTHENS A JOURNEY LIKE EXPLAINING THE SHORTCUT."
+      "date": "2026-12-05",
+      "title": "Answer for 2026-12-05 · part 1",
+      "path": "cards/2026-12-06/answer-1.svg",
+      "text": "AFTER THE MEETING, WE FORMED A COMMITTEE TO FIND OUT WHAT HAPPENED."
     }
   ]
 }
