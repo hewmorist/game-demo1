@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "alphabetDate": "2026-10-11",
-  "sourceEntryId": "GENERATED-2026-12-06",
-  "title": "Brief Remarks",
+  "sourceEntryId": "GENERATED-2026-12-07",
+  "title": "Professional Courtesy",
   "author": "AlanAi",
-  "quip": "\"BRIEF REMARKS,\" SAID THE SPEAKER, OPENING VOLUME THREE.",
-  "cipherAlphabet": "JPYFGMVZOAXIUSTLDKCNQEBHRW",
-  "patternKey": "LONGWINDED",
+  "quip": "EVERY EXPERT BEGINS BY NAMING THE MISTAKE AFTER SOMEONE ELSE.",
+  "cipherAlphabet": "YZMRKDVXUPABWQSNEGOHCJFLTI",
+  "patternKey": "BLACKSMITH",
   "hintPlain": "E",
   "machine": {
     "version": 1,
-    "wordType": "An adjective",
-    "clue": "Describes speech that could use a ruthless editor.",
+    "wordType": "A noun",
+    "clue": "A craftsperson who shapes heated iron or steel.",
     "trailVersion": "G3",
     "symbolMode": "occurrence-pool"
   },
   "readerCards": [
     {
       "kind": "clue",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "title": "Clue 1",
-      "path": "cards/2026-12-06/clue-1.svg",
-      "text": "CIPHER G MEANS E."
+      "path": "cards/2026-12-07/clue-1.svg",
+      "text": "CIPHER K MEANS E."
     },
     {
       "kind": "answer",
-      "date": "2026-12-05",
-      "title": "Answer for 2026-12-05 · part 1",
-      "path": "cards/2026-12-06/answer-1.svg",
-      "text": "AFTER THE MEETING, WE FORMED A COMMITTEE TO FIND OUT WHAT HAPPENED."
+      "date": "2026-12-06",
+      "title": "Answer for 2026-12-06 · part 1",
+      "path": "cards/2026-12-07/answer-1.svg",
+      "text": "\"BRIEF REMARKS,\" SAID THE SPEAKER, OPENING VOLUME THREE."
     }
   ]
 }
