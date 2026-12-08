@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "alphabetDate": "2026-10-11",
-  "sourceEntryId": "GENERATED-2026-12-07",
-  "title": "Professional Courtesy",
+  "sourceEntryId": "GENERATED-2026-12-08",
+  "title": "Numerical Magic",
   "author": "AlanAi",
-  "quip": "EVERY EXPERT BEGINS BY NAMING THE MISTAKE AFTER SOMEONE ELSE.",
-  "cipherAlphabet": "YZMRKDVXUPABWQSNEGOHCJFLTI",
-  "patternKey": "BLACKSMITH",
-  "hintPlain": "E",
+  "quip": "MATH HAS A FAVORITE MAGIC TRICK: TURNING NOTHING INTO TEN.",
+  "cipherAlphabet": "IZACTBPEXWHSOQUYJVKLRFDMNG",
+  "patternKey": "NIGHTSHADE",
+  "hintPlain": "T",
   "machine": {
     "version": 1,
     "wordType": "A noun",
-    "clue": "A craftsperson who shapes heated iron or steel.",
+    "clue": "A plant-family name spanning pantry staples and poisonous species.",
     "trailVersion": "G3",
     "symbolMode": "occurrence-pool"
   },
   "readerCards": [
     {
       "kind": "clue",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "title": "Clue 1",
-      "path": "cards/2026-12-07/clue-1.svg",
-      "text": "CIPHER K MEANS E."
+      "path": "cards/2026-12-08/clue-1.svg",
+      "text": "CIPHER L MEANS T."
     },
     {
       "kind": "answer",
-      "date": "2026-12-06",
-      "title": "Answer for 2026-12-06 · part 1",
-      "path": "cards/2026-12-07/answer-1.svg",
-      "text": "\"BRIEF REMARKS,\" SAID THE SPEAKER, OPENING VOLUME THREE."
+      "date": "2026-12-07",
+      "title": "Answer for 2026-12-07 · part 1",
+      "path": "cards/2026-12-08/answer-1.svg",
+      "text": "EVERY EXPERT BEGINS BY NAMING THE MISTAKE AFTER SOMEONE ELSE."
     }
   ]
 }
