@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "alphabetDate": "2026-10-11",
-  "sourceEntryId": "GENERATED-2026-12-08",
-  "title": "Numerical Magic",
+  "sourceEntryId": "GENERATED-2026-12-09",
+  "title": "First Draft",
   "author": "AlanAi",
-  "quip": "MATH HAS A FAVORITE MAGIC TRICK: TURNING NOTHING INTO TEN.",
-  "cipherAlphabet": "IZACTBPEXWHSOQUYJVKLRFDMNG",
-  "patternKey": "NIGHTSHADE",
-  "hintPlain": "T",
+  "quip": "ALIBIS GET BETTER WITH PRACTICE, WHICH MAKES THE FIRST ONE SOUND HONEST.",
+  "cipherAlphabet": "NIELDTUSJZOBQAWXKPRGHCYFMV",
+  "patternKey": "PAPERWEIGHT",
+  "hintPlain": "I",
   "machine": {
     "version": 1,
     "wordType": "A noun",
-    "clue": "A plant-family name spanning pantry staples and poisonous species.",
+    "clue": "A small weight used to keep loose sheets in place.",
     "trailVersion": "G3",
     "symbolMode": "occurrence-pool"
   },
   "readerCards": [
     {
       "kind": "clue",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "title": "Clue 1",
-      "path": "cards/2026-12-08/clue-1.svg",
-      "text": "CIPHER L MEANS T."
+      "path": "cards/2026-12-09/clue-1.svg",
+      "text": "CIPHER J MEANS I."
     },
     {
       "kind": "answer",
-      "date": "2026-12-07",
-      "title": "Answer for 2026-12-07 · part 1",
-      "path": "cards/2026-12-08/answer-1.svg",
-      "text": "EVERY EXPERT BEGINS BY NAMING THE MISTAKE AFTER SOMEONE ELSE."
+      "date": "2026-12-08",
+      "title": "Answer for 2026-12-08 · part 1",
+      "path": "cards/2026-12-09/answer-1.svg",
+      "text": "MATH HAS A FAVORITE MAGIC TRICK: TURNING NOTHING INTO TEN."
     }
   ]
 }
