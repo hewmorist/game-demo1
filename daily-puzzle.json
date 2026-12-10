@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "alphabetDate": "2026-10-11",
-  "sourceEntryId": "GENERATED-2026-12-09",
-  "title": "First Draft",
+  "sourceEntryId": "GENERATED-2026-12-10",
+  "title": "Polite Panic",
   "author": "AlanAi",
-  "quip": "ALIBIS GET BETTER WITH PRACTICE, WHICH MAKES THE FIRST ONE SOUND HONEST.",
-  "cipherAlphabet": "NIELDTUSJZOBQAWXKPRGHCYFMV",
-  "patternKey": "PAPERWEIGHT",
-  "hintPlain": "I",
+  "quip": "COURAGE IS PANIC THAT REMEMBERED ITS MANNERS.",
+  "cipherAlphabet": "ICURPVJMNXHKTLZEAWGFBOYQDS",
+  "patternKey": "THUNDERCLAP",
+  "hintPlain": "R",
   "machine": {
     "version": 1,
     "wordType": "A noun",
-    "clue": "A small weight used to keep loose sheets in place.",
+    "clue": "A sudden, sharp report from a storm.",
     "trailVersion": "G3",
     "symbolMode": "occurrence-pool"
   },
   "readerCards": [
     {
       "kind": "clue",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "title": "Clue 1",
-      "path": "cards/2026-12-09/clue-1.svg",
-      "text": "CIPHER J MEANS I."
+      "path": "cards/2026-12-10/clue-1.svg",
+      "text": "CIPHER W MEANS R."
     },
     {
       "kind": "answer",
-      "date": "2026-12-08",
-      "title": "Answer for 2026-12-08 · part 1",
-      "path": "cards/2026-12-09/answer-1.svg",
-      "text": "MATH HAS A FAVORITE MAGIC TRICK: TURNING NOTHING INTO TEN."
+      "date": "2026-12-09",
+      "title": "Answer for 2026-12-09 · part 1",
+      "path": "cards/2026-12-10/answer-1.svg",
+      "text": "ALIBIS GET BETTER WITH PRACTICE, WHICH MAKES THE FIRST ONE SOUND HONEST."
     }
   ]
 }
