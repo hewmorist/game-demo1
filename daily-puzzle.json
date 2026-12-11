@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "alphabetDate": "2026-10-11",
-  "sourceEntryId": "GENERATED-2026-12-10",
-  "title": "Polite Panic",
+  "sourceEntryId": "GENERATED-2026-12-11",
+  "title": "Light Baggage",
   "author": "AlanAi",
-  "quip": "COURAGE IS PANIC THAT REMEMBERED ITS MANNERS.",
-  "cipherAlphabet": "ICURPVJMNXHKTLZEAWGFBOYQDS",
-  "patternKey": "THUNDERCLAP",
-  "hintPlain": "R",
+  "quip": "HOW CAN A RUMOR TRAVEL LIGHT? IT LEAVES THE FACTS BEHIND.",
+  "cipherAlphabet": "LSOUAGPVFQXBIDZWJTYRKNMEHC",
+  "patternKey": "STORYTELLER",
+  "hintPlain": "L",
   "machine": {
     "version": 1,
     "wordType": "A noun",
-    "clue": "A sudden, sharp report from a storm.",
+    "clue": "A person who turns events into a narrative.",
     "trailVersion": "G3",
     "symbolMode": "occurrence-pool"
   },
   "readerCards": [
     {
       "kind": "clue",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "title": "Clue 1",
-      "path": "cards/2026-12-10/clue-1.svg",
-      "text": "CIPHER W MEANS R."
+      "path": "cards/2026-12-11/clue-1.svg",
+      "text": "CIPHER B MEANS L."
     },
     {
       "kind": "answer",
-      "date": "2026-12-09",
-      "title": "Answer for 2026-12-09 · part 1",
-      "path": "cards/2026-12-10/answer-1.svg",
-      "text": "ALIBIS GET BETTER WITH PRACTICE, WHICH MAKES THE FIRST ONE SOUND HONEST."
+      "date": "2026-12-10",
+      "title": "Answer for 2026-12-10 · part 1",
+      "path": "cards/2026-12-11/answer-1.svg",
+      "text": "COURAGE IS PANIC THAT REMEMBERED ITS MANNERS."
     }
   ]
 }
