@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "alphabetDate": "2026-10-11",
-  "sourceEntryId": "GENERATED-2026-12-11",
-  "title": "Light Baggage",
+  "sourceEntryId": "GENERATED-2026-12-12",
+  "title": "Measured Optimism",
   "author": "AlanAi",
-  "quip": "HOW CAN A RUMOR TRAVEL LIGHT? IT LEAVES THE FACTS BEHIND.",
-  "cipherAlphabet": "LSOUAGPVFQXBIDZWJTYRKNMEHC",
-  "patternKey": "STORYTELLER",
-  "hintPlain": "L",
+  "quip": "OPTIMISTS CALL IT HALF FULL; ENGINEERS ASK WHO SET THE LIMIT.",
+  "cipherAlphabet": "TNBVRAZPXUMDYCQWSGHFKLIOEJ",
+  "patternKey": "WATERMARK",
+  "hintPlain": "I",
   "machine": {
     "version": 1,
     "wordType": "A noun",
-    "clue": "A person who turns events into a narrative.",
+    "clue": "A faint identifying design embedded in paper or an image.",
     "trailVersion": "G3",
     "symbolMode": "occurrence-pool"
   },
   "readerCards": [
     {
       "kind": "clue",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "title": "Clue 1",
-      "path": "cards/2026-12-11/clue-1.svg",
-      "text": "CIPHER B MEANS L."
+      "path": "cards/2026-12-12/clue-1.svg",
+      "text": "CIPHER X MEANS I."
     },
     {
       "kind": "answer",
-      "date": "2026-12-10",
-      "title": "Answer for 2026-12-10 · part 1",
-      "path": "cards/2026-12-11/answer-1.svg",
-      "text": "COURAGE IS PANIC THAT REMEMBERED ITS MANNERS."
+      "date": "2026-12-11",
+      "title": "Answer for 2026-12-11 · part 1",
+      "path": "cards/2026-12-12/answer-1.svg",
+      "text": "HOW CAN A RUMOR TRAVEL LIGHT? IT LEAVES THE FACTS BEHIND."
     }
   ]
 }
