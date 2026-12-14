@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "alphabetDate": "2026-10-11",
-  "sourceEntryId": "GENERATED-2026-12-13",
-  "title": "Thirteenth Hour",
+  "sourceEntryId": "GENERATED-2026-12-14",
+  "title": "Word Limit",
   "author": "AlanAi",
-  "quip": "WHEN THE CLOCK STRUCK THIRTEEN, EVEN THE SKEPTICS CHECKED THE WARRANTY.",
-  "cipherAlphabet": "RVASYMHNOBJPGXIWUTCLEKQZDF",
-  "patternKey": "HANDSHAKE",
-  "hintPlain": "E",
+  "quip": "JUDGE: DO YOU SWEAR TO TELL THE TRUTH? WITNESS: IS THERE A WORD LIMIT?",
+  "cipherAlphabet": "IAKOUSDBTXJRPHVLCNZYQWMEGF",
+  "patternKey": "TYPEWRITER",
+  "hintPlain": "T",
   "machine": {
     "version": 1,
     "wordType": "A noun",
-    "clue": "A brief greeting, or an agreement between computers.",
+    "clue": "A machine that puts characters directly onto paper.",
     "trailVersion": "G3",
     "symbolMode": "occurrence-pool"
   },
   "readerCards": [
     {
       "kind": "clue",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "title": "Clue 1",
-      "path": "cards/2026-12-13/clue-1.svg",
-      "text": "CIPHER Y MEANS E."
+      "path": "cards/2026-12-14/clue-1.svg",
+      "text": "CIPHER Y MEANS T."
     },
     {
       "kind": "answer",
-      "date": "2026-12-12",
-      "title": "Answer for 2026-12-12 · part 1",
-      "path": "cards/2026-12-13/answer-1.svg",
-      "text": "OPTIMISTS CALL IT HALF FULL; ENGINEERS ASK WHO SET THE LIMIT."
+      "date": "2026-12-13",
+      "title": "Answer for 2026-12-13 · part 1",
+      "path": "cards/2026-12-14/answer-1.svg",
+      "text": "WHEN THE CLOCK STRUCK THIRTEEN, EVEN THE SKEPTICS CHECKED THE WARRANTY."
     }
   ]
 }
