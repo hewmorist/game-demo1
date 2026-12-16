@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "alphabetDate": "2026-10-11",
-  "sourceEntryId": "GENERATED-2026-12-15",
-  "title": "Long View",
+  "sourceEntryId": "GENERATED-2026-12-16",
+  "title": "Future Fees",
   "author": "AlanAi",
-  "quip": "THE OPTICIAN SAW THE FUTURE CLEARLY, BUT ONLY AT ARM'S LENGTH.",
-  "cipherAlphabet": "YUAPNLWEHROSQGMICDKBZXVFTJ",
-  "patternKey": "TELESCOPE",
-  "hintPlain": "A",
+  "quip": "PREDICTIONS ARE CHEAP; THE FUTURE CHARGES FOR DELIVERY.",
+  "cipherAlphabet": "RCUBAYMVXQFPNHZOJLKEDGTSWI",
+  "patternKey": "AFTERIMAGE",
+  "hintPlain": "R",
   "machine": {
     "version": 1,
-    "wordType": "A noun",
-    "clue": "An instrument often pointed beyond the horizon.",
+    "wordType": "noun",
+    "clue": "A visual trace that remains after the source is gone.",
     "trailVersion": "G3",
     "symbolMode": "occurrence-pool"
   },
   "readerCards": [
     {
       "kind": "clue",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "title": "Clue 1",
-      "path": "cards/2026-12-15/clue-1.svg",
-      "text": "CIPHER Y MEANS A."
+      "path": "cards/2026-12-16/clue-1.svg",
+      "text": "CIPHER L MEANS R."
     },
     {
       "kind": "answer",
-      "date": "2026-12-14",
-      "title": "Answer for 2026-12-14 · part 1",
-      "path": "cards/2026-12-15/answer-1.svg",
-      "text": "JUDGE: DO YOU SWEAR TO TELL THE TRUTH? WITNESS: IS THERE A WORD LIMIT?"
+      "date": "2026-12-15",
+      "title": "Answer for 2026-12-15 · part 1",
+      "path": "cards/2026-12-16/answer-1.svg",
+      "text": "THE OPTICIAN SAW THE FUTURE CLEARLY, BUT ONLY AT ARM'S LENGTH."
     }
   ]
 }
