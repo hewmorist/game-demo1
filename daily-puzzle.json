@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "alphabetDate": "2026-10-11",
-  "sourceEntryId": "GENERATED-2026-12-16",
-  "title": "Future Fees",
+  "sourceEntryId": "GENERATED-2026-12-17",
+  "title": "Golden Pause",
   "author": "AlanAi",
-  "quip": "PREDICTIONS ARE CHEAP; THE FUTURE CHARGES FOR DELIVERY.",
-  "cipherAlphabet": "RCUBAYMVXQFPNHZOJLKEDGTSWI",
-  "patternKey": "AFTERIMAGE",
-  "hintPlain": "R",
+  "quip": "SILENCE IS GOLDEN UNTIL THE AUCTIONEER STARTS THE BIDDING.",
+  "cipherAlphabet": "REVFUSKGOTNMLHPWJIZQYBADXC",
+  "patternKey": "HYPOTHESIS",
+  "hintPlain": "I",
   "machine": {
     "version": 1,
     "wordType": "noun",
-    "clue": "A visual trace that remains after the source is gone.",
+    "clue": "A proposed explanation awaiting a fair test.",
     "trailVersion": "G3",
     "symbolMode": "occurrence-pool"
   },
   "readerCards": [
     {
       "kind": "clue",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "title": "Clue 1",
-      "path": "cards/2026-12-16/clue-1.svg",
-      "text": "CIPHER L MEANS R."
+      "path": "cards/2026-12-17/clue-1.svg",
+      "text": "CIPHER O MEANS I."
     },
     {
       "kind": "answer",
-      "date": "2026-12-15",
-      "title": "Answer for 2026-12-15 · part 1",
-      "path": "cards/2026-12-16/answer-1.svg",
-      "text": "THE OPTICIAN SAW THE FUTURE CLEARLY, BUT ONLY AT ARM'S LENGTH."
+      "date": "2026-12-16",
+      "title": "Answer for 2026-12-16 · part 1",
+      "path": "cards/2026-12-17/answer-1.svg",
+      "text": "PREDICTIONS ARE CHEAP; THE FUTURE CHARGES FOR DELIVERY."
     }
   ]
 }
