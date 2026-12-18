@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "alphabetDate": "2026-10-11",
-  "sourceEntryId": "GENERATED-2026-12-17",
-  "title": "Golden Pause",
+  "sourceEntryId": "GENERATED-2026-12-18",
+  "title": "Missing Receipts",
   "author": "AlanAi",
-  "quip": "SILENCE IS GOLDEN UNTIL THE AUCTIONEER STARTS THE BIDDING.",
-  "cipherAlphabet": "REVFUSKGOTNMLHPWJIZQYBADXC",
-  "patternKey": "HYPOTHESIS",
-  "hintPlain": "I",
+  "quip": "A COMPROMISE IS AN ARGUMENT WHERE BOTH SIDES LOSE THEIR RECEIPTS.",
+  "cipherAlphabet": "BCQLZJRSEMOFUYVHPDINWTGAKX",
+  "patternKey": "NEGOTIATION",
+  "hintPlain": "A",
   "machine": {
     "version": 1,
     "wordType": "noun",
-    "clue": "A proposed explanation awaiting a fair test.",
+    "clue": "A structured exchange intended to narrow disagreement.",
     "trailVersion": "G3",
     "symbolMode": "occurrence-pool"
   },
   "readerCards": [
     {
       "kind": "clue",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "title": "Clue 1",
-      "path": "cards/2026-12-17/clue-1.svg",
-      "text": "CIPHER O MEANS I."
+      "path": "cards/2026-12-18/clue-1.svg",
+      "text": "CIPHER B MEANS A."
     },
     {
       "kind": "answer",
-      "date": "2026-12-16",
-      "title": "Answer for 2026-12-16 · part 1",
-      "path": "cards/2026-12-17/answer-1.svg",
-      "text": "PREDICTIONS ARE CHEAP; THE FUTURE CHARGES FOR DELIVERY."
+      "date": "2026-12-17",
+      "title": "Answer for 2026-12-17 · part 1",
+      "path": "cards/2026-12-18/answer-1.svg",
+      "text": "SILENCE IS GOLDEN UNTIL THE AUCTIONEER STARTS THE BIDDING."
     }
   ]
 }
