@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "alphabetDate": "2026-10-11",
-  "sourceEntryId": "GENERATED-2026-12-18",
-  "title": "Missing Receipts",
+  "sourceEntryId": "GENERATED-2026-12-19",
+  "title": "Common Trial",
   "author": "AlanAi",
-  "quip": "A COMPROMISE IS AN ARGUMENT WHERE BOTH SIDES LOSE THEIR RECEIPTS.",
-  "cipherAlphabet": "BCQLZJRSEMOFUYVHPDINWTGAKX",
-  "patternKey": "NEGOTIATION",
-  "hintPlain": "A",
+  "quip": "WHOEVER NAMED IT COMMON SENSE CLEARLY SKIPPED THE FIELD TEST.",
+  "cipherAlphabet": "KSUHPIZEQBYXVRNAWMJGLCOTDF",
+  "patternKey": "SKEPTICAL",
+  "hintPlain": "E",
   "machine": {
     "version": 1,
-    "wordType": "noun",
-    "clue": "A structured exchange intended to narrow disagreement.",
+    "wordType": "adjective",
+    "clue": "Inclined to question claims before accepting them.",
     "trailVersion": "G3",
     "symbolMode": "occurrence-pool"
   },
   "readerCards": [
     {
       "kind": "clue",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "title": "Clue 1",
-      "path": "cards/2026-12-18/clue-1.svg",
-      "text": "CIPHER B MEANS A."
+      "path": "cards/2026-12-19/clue-1.svg",
+      "text": "CIPHER P MEANS E."
     },
     {
       "kind": "answer",
-      "date": "2026-12-17",
-      "title": "Answer for 2026-12-17 · part 1",
-      "path": "cards/2026-12-18/answer-1.svg",
-      "text": "SILENCE IS GOLDEN UNTIL THE AUCTIONEER STARTS THE BIDDING."
+      "date": "2026-12-18",
+      "title": "Answer for 2026-12-18 · part 1",
+      "path": "cards/2026-12-19/answer-1.svg",
+      "text": "A COMPROMISE IS AN ARGUMENT WHERE BOTH SIDES LOSE THEIR RECEIPTS."
     }
   ]
 }
