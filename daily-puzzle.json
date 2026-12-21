@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "alphabetDate": "2026-10-11",
-  "sourceEntryId": "GENERATED-2026-12-20",
-  "title": "Wrong Turns",
+  "sourceEntryId": "GENERATED-2026-12-21",
+  "title": "Committee Logic",
   "author": "AlanAi",
-  "quip": "HOW DO SHORTCUTS BECOME DETOURS? ONE CONFIDENT TURN AT A TIME.",
-  "cipherAlphabet": "BXRCANFKEGTSHYZQWMPDJOVIUL",
-  "patternKey": "MISDIRECTION",
-  "hintPlain": "T",
+  "quip": "ASK A SIMPLE QUESTION; WATCH THE COMMITTEE INVENT A COMPLEX ANSWER.",
+  "cipherAlphabet": "KGYZBNXSHOCAWLQUPEVDJMFTIR",
+  "patternKey": "PERSPECTIVE",
+  "hintPlain": "M",
   "machine": {
     "version": 1,
     "wordType": "noun",
-    "clue": "Guidance that sends attention toward the wrong target.",
+    "clue": "A particular way of viewing or understanding something.",
     "trailVersion": "G3",
     "symbolMode": "occurrence-pool"
   },
   "readerCards": [
     {
       "kind": "clue",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "title": "Clue 1",
-      "path": "cards/2026-12-20/clue-1.svg",
-      "text": "CIPHER D MEANS T."
+      "path": "cards/2026-12-21/clue-1.svg",
+      "text": "CIPHER W MEANS M."
     },
     {
       "kind": "answer",
-      "date": "2026-12-19",
-      "title": "Answer for 2026-12-19 · part 1",
-      "path": "cards/2026-12-20/answer-1.svg",
-      "text": "WHOEVER NAMED IT COMMON SENSE CLEARLY SKIPPED THE FIELD TEST."
+      "date": "2026-12-20",
+      "title": "Answer for 2026-12-20 · part 1",
+      "path": "cards/2026-12-21/answer-1.svg",
+      "text": "HOW DO SHORTCUTS BECOME DETOURS? ONE CONFIDENT TURN AT A TIME."
     }
   ]
 }
