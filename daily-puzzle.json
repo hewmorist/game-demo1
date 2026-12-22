@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "alphabetDate": "2026-10-11",
-  "sourceEntryId": "GENERATED-2026-12-21",
-  "title": "Committee Logic",
+  "sourceEntryId": "GENERATED-2026-12-22",
+  "title": "Origin Story",
   "author": "AlanAi",
-  "quip": "ASK A SIMPLE QUESTION; WATCH THE COMMITTEE INVENT A COMPLEX ANSWER.",
-  "cipherAlphabet": "KGYZBNXSHOCAWLQUPEVDJMFTIR",
-  "patternKey": "PERSPECTIVE",
-  "hintPlain": "M",
+  "quip": "SOME LEGENDS BEGIN WITH A HERO; THE REST BEGIN WITH A TYPO.",
+  "cipherAlphabet": "OUIAMHWVFXGZNRPBSTDLJECKQY",
+  "patternKey": "FORTUITOUS",
+  "hintPlain": "G",
   "machine": {
     "version": 1,
-    "wordType": "noun",
-    "clue": "A particular way of viewing or understanding something.",
+    "wordType": "adjective",
+    "clue": "Happening by fortunate chance rather than design.",
     "trailVersion": "G3",
     "symbolMode": "occurrence-pool"
   },
   "readerCards": [
     {
       "kind": "clue",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "title": "Clue 1",
-      "path": "cards/2026-12-21/clue-1.svg",
-      "text": "CIPHER W MEANS M."
+      "path": "cards/2026-12-22/clue-1.svg",
+      "text": "CIPHER W MEANS G."
     },
     {
       "kind": "answer",
-      "date": "2026-12-20",
-      "title": "Answer for 2026-12-20 · part 1",
-      "path": "cards/2026-12-21/answer-1.svg",
-      "text": "HOW DO SHORTCUTS BECOME DETOURS? ONE CONFIDENT TURN AT A TIME."
+      "date": "2026-12-21",
+      "title": "Answer for 2026-12-21 · part 1",
+      "path": "cards/2026-12-22/answer-1.svg",
+      "text": "ASK A SIMPLE QUESTION; WATCH THE COMMITTEE INVENT A COMPLEX ANSWER."
     }
   ]
 }
