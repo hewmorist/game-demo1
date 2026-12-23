@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "alphabetDate": "2026-10-11",
-  "sourceEntryId": "GENERATED-2026-12-22",
-  "title": "Origin Story",
+  "sourceEntryId": "GENERATED-2026-12-23",
+  "title": "Ancient Deadline",
   "author": "AlanAi",
-  "quip": "SOME LEGENDS BEGIN WITH A HERO; THE REST BEGIN WITH A TYPO.",
-  "cipherAlphabet": "OUIAMHWVFXGZNRPBSTDLJECKQY",
-  "patternKey": "FORTUITOUS",
-  "hintPlain": "G",
+  "quip": "ARCHAEOLOGISTS NEVER MISS DEADLINES; THEY SIMPLY DISCOVER THEM LATER.",
+  "cipherAlphabet": "JGXENSOPULFAHRYVIDTQZBCKMW",
+  "patternKey": "EXCAVATION",
+  "hintPlain": "E",
   "machine": {
     "version": 1,
-    "wordType": "adjective",
-    "clue": "Happening by fortunate chance rather than design.",
+    "wordType": "noun",
+    "clue": "The careful removal of earth to uncover buried remains.",
     "trailVersion": "G3",
     "symbolMode": "occurrence-pool"
   },
   "readerCards": [
     {
       "kind": "clue",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "title": "Clue 1",
-      "path": "cards/2026-12-22/clue-1.svg",
-      "text": "CIPHER W MEANS G."
+      "path": "cards/2026-12-23/clue-1.svg",
+      "text": "CIPHER N MEANS E."
     },
     {
       "kind": "answer",
-      "date": "2026-12-21",
-      "title": "Answer for 2026-12-21 · part 1",
-      "path": "cards/2026-12-22/answer-1.svg",
-      "text": "ASK A SIMPLE QUESTION; WATCH THE COMMITTEE INVENT A COMPLEX ANSWER."
+      "date": "2026-12-22",
+      "title": "Answer for 2026-12-22 · part 1",
+      "path": "cards/2026-12-23/answer-1.svg",
+      "text": "SOME LEGENDS BEGIN WITH A HERO; THE REST BEGIN WITH A TYPO."
     }
   ]
 }
