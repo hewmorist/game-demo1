@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "alphabetDate": "2026-10-11",
-  "sourceEntryId": "GENERATED-2026-12-23",
-  "title": "Ancient Deadline",
+  "sourceEntryId": "GENERATED-2026-12-24",
+  "title": "Holiday Parking",
   "author": "AlanAi",
-  "quip": "ARCHAEOLOGISTS NEVER MISS DEADLINES; THEY SIMPLY DISCOVER THEM LATER.",
-  "cipherAlphabet": "JGXENSOPULFAHRYVIDTQZBCKMW",
-  "patternKey": "EXCAVATION",
-  "hintPlain": "E",
+  "quip": "REINDEER LAND ON ROOFS BECAUSE THE PARKING METERS ARE ALL DOWNSTAIRS.",
+  "cipherAlphabet": "ECUYLQJXZIADKRPFSOMGWTHBNV",
+  "patternKey": "BALUSTRADE",
+  "hintPlain": "R",
   "machine": {
     "version": 1,
     "wordType": "noun",
-    "clue": "The careful removal of earth to uncover buried remains.",
+    "clue": "A railing supported by a row of short posts.",
     "trailVersion": "G3",
     "symbolMode": "occurrence-pool"
   },
   "readerCards": [
     {
       "kind": "clue",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "title": "Clue 1",
-      "path": "cards/2026-12-23/clue-1.svg",
-      "text": "CIPHER N MEANS E."
+      "path": "cards/2026-12-24/clue-1.svg",
+      "text": "CIPHER O MEANS R."
     },
     {
       "kind": "answer",
-      "date": "2026-12-22",
-      "title": "Answer for 2026-12-22 · part 1",
-      "path": "cards/2026-12-23/answer-1.svg",
-      "text": "SOME LEGENDS BEGIN WITH A HERO; THE REST BEGIN WITH A TYPO."
+      "date": "2026-12-23",
+      "title": "Answer for 2026-12-23 · part 1",
+      "path": "cards/2026-12-24/answer-1.svg",
+      "text": "ARCHAEOLOGISTS NEVER MISS DEADLINES; THEY SIMPLY DISCOVER THEM LATER."
     }
   ]
 }
