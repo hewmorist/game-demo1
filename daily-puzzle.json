@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "alphabetDate": "2026-10-11",
-  "sourceEntryId": "GENERATED-2026-12-24",
-  "title": "Holiday Parking",
+  "sourceEntryId": "GENERATED-2026-12-25",
+  "title": "Secret Shape",
   "author": "AlanAi",
-  "quip": "REINDEER LAND ON ROOFS BECAUSE THE PARKING METERS ARE ALL DOWNSTAIRS.",
-  "cipherAlphabet": "ECUYLQJXZIADKRPFSOMGWTHBNV",
-  "patternKey": "BALUSTRADE",
-  "hintPlain": "R",
+  "quip": "NOTHING SAYS GUESS WHAT IT IS LIKE A TENNIS RACKET IN WRAPPING PAPER.",
+  "cipherAlphabet": "IJYPOSMGHLXAWUNTRQVKZBDECF",
+  "patternKey": "PERCOLATE",
+  "hintPlain": "T",
   "machine": {
     "version": 1,
-    "wordType": "noun",
-    "clue": "A railing supported by a row of short posts.",
+    "wordType": "verb",
+    "clue": "To seep slowly through a porous material.",
     "trailVersion": "G3",
     "symbolMode": "occurrence-pool"
   },
   "readerCards": [
     {
       "kind": "clue",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "title": "Clue 1",
-      "path": "cards/2026-12-24/clue-1.svg",
-      "text": "CIPHER O MEANS R."
+      "path": "cards/2026-12-25/clue-1.svg",
+      "text": "CIPHER K MEANS T."
     },
     {
       "kind": "answer",
-      "date": "2026-12-23",
-      "title": "Answer for 2026-12-23 · part 1",
-      "path": "cards/2026-12-24/answer-1.svg",
-      "text": "ARCHAEOLOGISTS NEVER MISS DEADLINES; THEY SIMPLY DISCOVER THEM LATER."
+      "date": "2026-12-24",
+      "title": "Answer for 2026-12-24 · part 1",
+      "path": "cards/2026-12-25/answer-1.svg",
+      "text": "REINDEER LAND ON ROOFS BECAUSE THE PARKING METERS ARE ALL DOWNSTAIRS."
     }
   ]
 }
