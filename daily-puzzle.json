@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "alphabetDate": "2026-10-11",
-  "sourceEntryId": "GENERATED-2026-12-25",
-  "title": "Secret Shape",
+  "sourceEntryId": "GENERATED-2026-12-26",
+  "title": "Stretch Goal",
   "author": "AlanAi",
-  "quip": "NOTHING SAYS GUESS WHAT IT IS LIKE A TENNIS RACKET IN WRAPPING PAPER.",
-  "cipherAlphabet": "IJYPOSMGHLXAWUNTRQVKZBDECF",
-  "patternKey": "PERCOLATE",
-  "hintPlain": "T",
+  "quip": "DURING YOGA I FINALLY TOUCHED MY TOES, BUT THEY WERE SOMEONE ELSE'S.",
+  "cipherAlphabet": "CEVOWKZMJRPSAQGHUDBYXTFILN",
+  "patternKey": "PERIMETER",
+  "hintPlain": "E",
   "machine": {
     "version": 1,
-    "wordType": "verb",
-    "clue": "To seep slowly through a porous material.",
+    "wordType": "noun",
+    "clue": "The distance all the way around a flat shape.",
     "trailVersion": "G3",
     "symbolMode": "occurrence-pool"
   },
   "readerCards": [
     {
       "kind": "clue",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "title": "Clue 1",
-      "path": "cards/2026-12-25/clue-1.svg",
-      "text": "CIPHER K MEANS T."
+      "path": "cards/2026-12-26/clue-1.svg",
+      "text": "CIPHER W MEANS E."
     },
     {
       "kind": "answer",
-      "date": "2026-12-24",
-      "title": "Answer for 2026-12-24 · part 1",
-      "path": "cards/2026-12-25/answer-1.svg",
-      "text": "REINDEER LAND ON ROOFS BECAUSE THE PARKING METERS ARE ALL DOWNSTAIRS."
+      "date": "2026-12-25",
+      "title": "Answer for 2026-12-25 · part 1",
+      "path": "cards/2026-12-26/answer-1.svg",
+      "text": "NOTHING SAYS GUESS WHAT IT IS LIKE A TENNIS RACKET IN WRAPPING PAPER."
     }
   ]
 }
