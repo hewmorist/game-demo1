@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "alphabetDate": "2026-10-11",
-  "sourceEntryId": "GENERATED-2026-12-29",
-  "title": "Night Sounds",
+  "sourceEntryId": "GENERATED-2026-12-30",
+  "title": "Course Etiquette",
   "author": "AlanAi",
-  "quip": "CAMPING TAUGHT ME THAT A ZIPPER AT MIDNIGHT IS LOUDER THAN THUNDER.",
-  "cipherAlphabet": "FMBIPRECJGSOHAYUTDWXNZQKVL",
-  "patternKey": "WATERCRESS",
-  "hintPlain": "A",
+  "quip": "GOLF LESSON ONE: THE BALL IS NOT LOST UNTIL EVERYONE HAS OFFERED ADVICE.",
+  "cipherAlphabet": "FVUPDOTQKXYRGSCAZNHJELIWMB",
+  "patternKey": "CANDLESTICK",
+  "hintPlain": "O",
   "machine": {
     "version": 1,
     "wordType": "noun",
-    "clue": "A peppery green often tucked into an egg sandwich.",
+    "clue": "A dinner-table holder that catches wax.",
     "trailVersion": "G3",
     "symbolMode": "occurrence-pool"
   },
   "readerCards": [
     {
       "kind": "clue",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "title": "Clue 1",
-      "path": "cards/2026-12-29/clue-1.svg",
-      "text": "CIPHER F MEANS A."
+      "path": "cards/2026-12-30/clue-1.svg",
+      "text": "CIPHER C MEANS O."
     },
     {
       "kind": "answer",
-      "date": "2026-12-28",
-      "title": "Answer for 2026-12-28 · part 1",
-      "path": "cards/2026-12-29/answer-1.svg",
-      "text": "AT A BUFFET, THE SALAD BAR IS WHERE I GO TO MAKE MY PLATE LOOK INNOCENT."
+      "date": "2026-12-29",
+      "title": "Answer for 2026-12-29 · part 1",
+      "path": "cards/2026-12-30/answer-1.svg",
+      "text": "CAMPING TAUGHT ME THAT A ZIPPER AT MIDNIGHT IS LOUDER THAN THUNDER."
     }
   ]
 }
