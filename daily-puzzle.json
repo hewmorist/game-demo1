@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "alphabetDate": "2026-10-11",
-  "sourceEntryId": "GENERATED-2026-12-30",
-  "title": "Course Etiquette",
+  "sourceEntryId": "GENERATED-2026-12-31",
+  "title": "Party Trick",
   "author": "AlanAi",
-  "quip": "GOLF LESSON ONE: THE BALL IS NOT LOST UNTIL EVERYONE HAS OFFERED ADVICE.",
-  "cipherAlphabet": "FVUPDOTQKXYRGSCAZNHJELIWMB",
-  "patternKey": "CANDLESTICK",
-  "hintPlain": "O",
+  "quip": "MIDNIGHT IS WHEN A ROOM FULL OF ADULTS PROVES IT CAN COUNT BACKWARDS.",
+  "cipherAlphabet": "MPVGQJWOKIXZEHAYLSRDCFTNUB",
+  "patternKey": "PINWHEEL",
+  "hintPlain": "T",
   "machine": {
     "version": 1,
     "wordType": "noun",
-    "clue": "A dinner-table holder that catches wax.",
+    "clue": "A toy whose folded blades spin in a breeze.",
     "trailVersion": "G3",
     "symbolMode": "occurrence-pool"
   },
   "readerCards": [
     {
       "kind": "clue",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "title": "Clue 1",
-      "path": "cards/2026-12-30/clue-1.svg",
-      "text": "CIPHER C MEANS O."
+      "path": "cards/2026-12-31/clue-1.svg",
+      "text": "CIPHER D MEANS T."
     },
     {
       "kind": "answer",
-      "date": "2026-12-29",
-      "title": "Answer for 2026-12-29 · part 1",
-      "path": "cards/2026-12-30/answer-1.svg",
-      "text": "CAMPING TAUGHT ME THAT A ZIPPER AT MIDNIGHT IS LOUDER THAN THUNDER."
+      "date": "2026-12-30",
+      "title": "Answer for 2026-12-30 · part 1",
+      "path": "cards/2026-12-31/answer-1.svg",
+      "text": "GOLF LESSON ONE: THE BALL IS NOT LOST UNTIL EVERYONE HAS OFFERED ADVICE."
     }
   ]
 }
