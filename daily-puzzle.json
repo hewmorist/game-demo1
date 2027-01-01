@@ -1,35 +1,35 @@
 {
   "version": 1,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "alphabetDate": "2026-10-11",
-  "sourceEntryId": "GENERATED-2026-12-31",
-  "title": "Party Trick",
+  "sourceEntryId": "GENERATED-2027-01-01",
+  "title": "Borrowed Time",
   "author": "AlanAi",
-  "quip": "MIDNIGHT IS WHEN A ROOM FULL OF ADULTS PROVES IT CAN COUNT BACKWARDS.",
-  "cipherAlphabet": "MPVGQJWOKIXZEHAYLSRDCFTNUB",
-  "patternKey": "PINWHEEL",
-  "hintPlain": "T",
+  "quip": "PLOT TWIST: THE LIBRARY BOOK ON PROCRASTINATION IS FOUR WEEKS OVERDUE.",
+  "cipherAlphabet": "RYTMGJQZEVHPSXFABUWNDKLCIO",
+  "patternKey": "SANDCASTLE",
+  "hintPlain": "O",
   "machine": {
     "version": 1,
     "wordType": "noun",
-    "clue": "A toy whose folded blades spin in a breeze.",
+    "clue": "A beachside fortress with a very short lease.",
     "trailVersion": "G3",
     "symbolMode": "occurrence-pool"
   },
   "readerCards": [
     {
       "kind": "clue",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "title": "Clue 1",
-      "path": "cards/2026-12-31/clue-1.svg",
-      "text": "CIPHER D MEANS T."
+      "path": "cards/2027-01-01/clue-1.svg",
+      "text": "CIPHER F MEANS O."
     },
     {
       "kind": "answer",
-      "date": "2026-12-30",
-      "title": "Answer for 2026-12-30 · part 1",
-      "path": "cards/2026-12-31/answer-1.svg",
-      "text": "GOLF LESSON ONE: THE BALL IS NOT LOST UNTIL EVERYONE HAS OFFERED ADVICE."
+      "date": "2026-12-31",
+      "title": "Answer for 2026-12-31 · part 1",
+      "path": "cards/2027-01-01/answer-1.svg",
+      "text": "MIDNIGHT IS WHEN A ROOM FULL OF ADULTS PROVES IT CAN COUNT BACKWARDS."
     }
   ]
 }
